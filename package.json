@@ -1,0 +1,12 @@
+{
+  "name": "car-detection-app",
+  "version": "1.0.0",
+  "description": "Upload an image to detect car model names using Claude Vision API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.52.0"
+  }
+}
